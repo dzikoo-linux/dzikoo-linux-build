@@ -1,0 +1,15 @@
+# ISO files are too large for GitHub (>100MB limit)
+*.iso
+*.img
+
+# Cubic working directories
+cubic-project/custom-root/
+cubic-project/squashfs-root/
+
+# Temporary build artifacts
+*.tmp
+*.log
+build-output/
+# OS clutter
+.DS_Store
+Thumbs.db
